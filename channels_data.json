@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T02:52:29.557868+00:00",
+  "fetched_at": "2026-12-26T02:43:08.208092+00:00",
   "search_queries": [
     "สรุปสอบ IC",
     "ข้อสอบ IC",
@@ -17,49 +17,31 @@
   "new_videos_days": 365,
   "channels": [
     {
-      "channel_name": "ขออนุญาตขายประกัน",
-      "channel_id": "UC12zHJ2A34JjRZi3afCa-Kw",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "xjzthMHAQsY",
-          "title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-          "thumbnail_url": "https://i.ytimg.com/vi/xjzthMHAQsY/maxresdefault.jpg",
-          "duration_seconds": 5754,
-          "view_count": 320978,
-          "like_count": 3943,
-          "comment_count": 408,
-          "engagement_rate": 1.36,
-          "publish_date": "2022-06-20T09:40:24Z"
-        }
-      ]
-    },
-    {
       "channel_name": "Alongkorn .S (GogGag)",
       "channel_id": "UCyvCn7dIu5HoWA-IrgMkT1Q",
       "is_own_channel": false,
       "videos": [
         {
-          "video_id": "EceFJFpLqnc",
-          "title": "เนื้อหาเพิ่มเติม IC หมวดที่ 1 บทที่ 1,2 และ 6",
-          "thumbnail_url": "https://i.ytimg.com/vi/EceFJFpLqnc/maxresdefault.jpg",
-          "duration_seconds": 2887,
-          "view_count": 8415,
-          "like_count": 223,
-          "comment_count": 18,
-          "engagement_rate": 2.86,
-          "publish_date": "2023-08-29T11:14:59Z"
-        },
-        {
           "video_id": "L5V903f585o",
           "title": "IC Plain หมวดที่ 1 Intro บทที่ 1",
           "thumbnail_url": "https://i.ytimg.com/vi/L5V903f585o/maxresdefault.jpg",
           "duration_seconds": 2954,
-          "view_count": 116534,
+          "view_count": 116539,
           "like_count": 1251,
           "comment_count": 150,
           "engagement_rate": 1.2,
           "publish_date": "2018-04-25T14:23:54Z"
+        },
+        {
+          "video_id": "EceFJFpLqnc",
+          "title": "เนื้อหาเพิ่มเติม IC หมวดที่ 1 บทที่ 1,2 และ 6",
+          "thumbnail_url": "https://i.ytimg.com/vi/EceFJFpLqnc/maxresdefault.jpg",
+          "duration_seconds": 2887,
+          "view_count": 8420,
+          "like_count": 223,
+          "comment_count": 18,
+          "engagement_rate": 2.86,
+          "publish_date": "2023-08-29T11:14:59Z"
         },
         {
           "video_id": "aTDBa0ZUNVc",
@@ -84,8 +66,8 @@
           "title": "สรุปข้อสอบ IC License | Plain Product หมวดที่ 1 (พร้อมสอบใน 1 ชั่วโมง)",
           "thumbnail_url": "https://i.ytimg.com/vi/1P2smTVWtnk/hqdefault.jpg",
           "duration_seconds": 3485,
-          "view_count": 97884,
-          "like_count": 2268,
+          "view_count": 97913,
+          "like_count": 2270,
           "comment_count": 54,
           "engagement_rate": 2.37,
           "publish_date": "2022-10-19T04:01:25Z"
@@ -95,7 +77,7 @@
           "title": "ตะลุยโจทย์แนวข้อสอบ IC License | EP.1 IC Plain ชุดที่ 1 (แนวข้อสอบจริง)",
           "thumbnail_url": "https://i.ytimg.com/vi/oT0keVyln-g/maxresdefault.jpg",
           "duration_seconds": 985,
-          "view_count": 30486,
+          "view_count": 30497,
           "like_count": 608,
           "comment_count": 15,
           "engagement_rate": 2.04,
@@ -106,10 +88,10 @@
           "title": "สรุปข้อสอบ IC License | Plain Product หมวดที่ 3 | EP.1 ตราสารทุนและหุ้นสามัญ (ครบจบใน 1 ชั่วโมง)",
           "thumbnail_url": "https://i.ytimg.com/vi/7aoSxxmZAJc/hqdefault.jpg",
           "duration_seconds": 2422,
-          "view_count": 20101,
-          "like_count": 323,
+          "view_count": 20104,
+          "like_count": 324,
           "comment_count": 3,
-          "engagement_rate": 1.62,
+          "engagement_rate": 1.63,
           "publish_date": "2022-11-14T11:38:15Z"
         },
         {
@@ -117,10 +99,10 @@
           "title": "สรุปข้อสอบ IC Plain (P1) | หมวด 3 บทที่ 1 ภาพรวมตราสารทุนและหุ้นสามัญ (เข้าใจใน 20 นาที)",
           "thumbnail_url": "https://i.ytimg.com/vi/zyvAvPEvdBg/maxresdefault.jpg",
           "duration_seconds": 1210,
-          "view_count": 10370,
-          "like_count": 186,
+          "view_count": 10374,
+          "like_count": 188,
           "comment_count": 0,
-          "engagement_rate": 1.79,
+          "engagement_rate": 1.81,
           "publish_date": "2022-11-07T09:14:52Z"
         },
         {
@@ -128,51 +110,22 @@
           "title": "ตะลุยโจทย์แนวข้อสอบ IC License | EP.2 IC Plain ชุดที่ 2 (Update 2566)",
           "thumbnail_url": "https://i.ytimg.com/vi/D9kInv67NqQ/maxresdefault.jpg",
           "duration_seconds": 1378,
-          "view_count": 25899,
+          "view_count": 25903,
           "like_count": 483,
           "comment_count": 20,
           "engagement_rate": 1.94,
           "publish_date": "2023-01-19T01:37:53Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "AIMC Knowledge",
-      "channel_id": "UCTzgulf5uHzUvCvc2xmbPuw",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "m0nMtE2p2gU",
-          "title": "IC Plain : หมวดที่ 1_บทที่ 1 และ บทที่ 2 - อ.ดวงดี",
-          "thumbnail_url": "https://i.ytimg.com/vi/m0nMtE2p2gU/maxresdefault.jpg",
-          "duration_seconds": 4565,
-          "view_count": 102596,
-          "like_count": 1559,
-          "comment_count": 65,
-          "engagement_rate": 1.58,
-          "publish_date": "2021-04-01T02:23:52Z"
         },
         {
-          "video_id": "xDpvic3xfXI",
-          "title": "IC Plain : หมวดที่ 3_ความรู้เกี่ยวกับผลิตภัณฑ์ตลาดทุน : ตราสารทั่วไป Part 1_อ.ดวงดี",
-          "thumbnail_url": "https://i.ytimg.com/vi/xDpvic3xfXI/maxresdefault.jpg",
-          "duration_seconds": 2332,
-          "view_count": 34395,
-          "like_count": 385,
-          "comment_count": 5,
-          "engagement_rate": 1.13,
-          "publish_date": "2021-05-11T06:17:08Z"
-        },
-        {
-          "video_id": "KtnNw_wEaB4",
-          "title": "IC Plain : หมวดที่ 1_บทที่ 3 - 6 _อ.ดวงดี",
-          "thumbnail_url": "https://i.ytimg.com/vi/KtnNw_wEaB4/maxresdefault.jpg",
-          "duration_seconds": 2466,
-          "view_count": 35875,
-          "like_count": 428,
-          "comment_count": 8,
-          "engagement_rate": 1.22,
-          "publish_date": "2021-04-09T02:43:43Z"
+          "video_id": "zExda_lHnEc",
+          "title": "สรุปข้อสอบ IC License | Plain Product บทที่ 1 การลงทุนและตลาดการเงิน (สรุปสั้นไม่เกิน 10 นาที)",
+          "thumbnail_url": "https://i.ytimg.com/vi/zExda_lHnEc/maxresdefault.jpg",
+          "duration_seconds": 453,
+          "view_count": 4656,
+          "like_count": 97,
+          "comment_count": 2,
+          "engagement_rate": 2.13,
+          "publish_date": "2022-12-12T03:46:58Z"
         }
       ]
     },
@@ -186,8 +139,8 @@
           "title": "IC Plain เทคนิคสอบผ่าน : Smart Wealth อ.ยีน EP.1",
           "thumbnail_url": "https://i.ytimg.com/vi/HoTkemtnEsg/maxresdefault.jpg",
           "duration_seconds": 758,
-          "view_count": 74765,
-          "like_count": 1119,
+          "view_count": 74795,
+          "like_count": 1120,
           "comment_count": 81,
           "engagement_rate": 1.61,
           "publish_date": "2020-06-22T15:16:36Z"
@@ -197,7 +150,7 @@
           "title": "IC Plain หมวดที่ 1 บทที่ 1 : Smart Wealth อ.ยีน EP.2",
           "thumbnail_url": "https://i.ytimg.com/vi/y5I7HqXqtC8/maxresdefault.jpg",
           "duration_seconds": 1192,
-          "view_count": 65781,
+          "view_count": 65800,
           "like_count": 880,
           "comment_count": 46,
           "engagement_rate": 1.41,
@@ -206,64 +159,31 @@
       ]
     },
     {
-      "channel_name": "ThaiPFA",
-      "channel_id": "UCLFDCdJX1DyIIUGapeCIOjg",
+      "channel_name": "AIMC Knowledge",
+      "channel_id": "UCTzgulf5uHzUvCvc2xmbPuw",
       "is_own_channel": false,
       "videos": [
         {
-          "video_id": "Cr7ini2GJaM",
-          "title": "ใบอนุญาต ผู้แนะนำการลงทุนด้านหลักทรัพย์ IC ผู้วางแผนการลงทุน IP คืออะไรทำงานอย่างไร ได้มาได้อย่างไร",
-          "thumbnail_url": "https://i.ytimg.com/vi/Cr7ini2GJaM/maxresdefault.jpg",
-          "duration_seconds": 183,
-          "view_count": 4517,
-          "like_count": 103,
-          "comment_count": 11,
-          "engagement_rate": 2.52,
-          "publish_date": "2023-09-27T00:00:03Z"
+          "video_id": "m0nMtE2p2gU",
+          "title": "IC Plain : หมวดที่ 1_บทที่ 1 และ บทที่ 2 - อ.ดวงดี",
+          "thumbnail_url": "https://i.ytimg.com/vi/m0nMtE2p2gU/maxresdefault.jpg",
+          "duration_seconds": 4565,
+          "view_count": 102616,
+          "like_count": 1559,
+          "comment_count": 65,
+          "engagement_rate": 1.58,
+          "publish_date": "2021-04-01T02:23:52Z"
         },
         {
-          "video_id": "0vDlW7dFCoE",
-          "title": "อยากเป็น IC หรือ IP ต้องเริ่มจากตรงไหน? 🎯",
-          "thumbnail_url": "https://i.ytimg.com/vi/0vDlW7dFCoE/maxresdefault.jpg",
-          "duration_seconds": 83,
-          "view_count": 75960,
-          "like_count": 268,
-          "comment_count": 7,
-          "engagement_rate": 0.36,
-          "publish_date": "2025-10-11T00:40:00Z"
-        },
-        {
-          "video_id": "V7OrWg5EVsY",
-          "title": "รู้จักใบอนุญาตผู้แนะนำการลงทุน หรือ IC License และใบอนุญาตผู้วางแผนการลงทุน หรือ IP License |ThaiPFA",
-          "thumbnail_url": "https://i.ytimg.com/vi/V7OrWg5EVsY/maxresdefault.jpg",
-          "duration_seconds": 412,
-          "view_count": 22377,
-          "like_count": 396,
-          "comment_count": 51,
-          "engagement_rate": 2.0,
-          "publish_date": "2021-03-20T11:00:18Z"
-        },
-        {
-          "video_id": "59q1U85A3V4",
-          "title": "IC หรือ IP? CFP® หรือ AFPT™? ต่างกันยังไง? ใครเหมาะกับอะไร? I ThaiPFA News",
-          "thumbnail_url": "https://i.ytimg.com/vi/59q1U85A3V4/maxresdefault.jpg",
-          "duration_seconds": 120,
-          "view_count": 2915,
-          "like_count": 62,
-          "comment_count": 7,
-          "engagement_rate": 2.37,
-          "publish_date": "2025-04-11T09:53:16Z"
-        },
-        {
-          "video_id": "LZbH5FBLxNA",
-          "title": "เส้นทางสู่ IC และ  IP ที่ไม่ต้องรอใบปริญญา! I ThaiPFA รีวิว EP.9",
-          "thumbnail_url": "https://i.ytimg.com/vi/LZbH5FBLxNA/maxresdefault.jpg",
-          "duration_seconds": 379,
-          "view_count": 375,
-          "like_count": 10,
-          "comment_count": 0,
-          "engagement_rate": 2.67,
-          "publish_date": "2025-06-20T06:16:56Z"
+          "video_id": "KtnNw_wEaB4",
+          "title": "IC Plain : หมวดที่ 1_บทที่ 3 - 6 _อ.ดวงดี",
+          "thumbnail_url": "https://i.ytimg.com/vi/KtnNw_wEaB4/maxresdefault.jpg",
+          "duration_seconds": 2466,
+          "view_count": 35879,
+          "like_count": 428,
+          "comment_count": 8,
+          "engagement_rate": 1.22,
+          "publish_date": "2021-04-09T02:43:43Z"
         }
       ]
     },
@@ -277,7 +197,7 @@
           "title": "ATP Academy | ติวสอบ IC หมวดที่ 2 จรรยาบรรณและจริยธรรม",
           "thumbnail_url": "https://i.ytimg.com/vi/gxVkDNsCmGI/maxresdefault.jpg",
           "duration_seconds": 6350,
-          "view_count": 7932,
+          "view_count": 7936,
           "like_count": 89,
           "comment_count": 4,
           "engagement_rate": 1.17,
@@ -288,80 +208,102 @@
           "title": "ATP Academy | ติวสอบ IC หมวดที่ 1 [บทที่ 1] ปัจจัยแวดล้อมของการลงทุนและตลาดเงิน",
           "thumbnail_url": "https://i.ytimg.com/vi/3oapxVixcvk/maxresdefault.jpg",
           "duration_seconds": 2308,
-          "view_count": 30405,
+          "view_count": 30418,
           "like_count": 437,
           "comment_count": 9,
           "engagement_rate": 1.47,
           "publish_date": "2024-04-25T07:54:27Z"
         },
         {
-          "video_id": "x2c-ZEaGhWM",
-          "title": "ATP Academy | ติวสอบ IC หมวดที่ 1 [บทที่ 3] อัตราผลตอบแทนและความเสี่ยงจากการลงทุนในหลักทรัพย์",
-          "thumbnail_url": "https://i.ytimg.com/vi/x2c-ZEaGhWM/maxresdefault.jpg",
-          "duration_seconds": 3610,
-          "view_count": 8157,
-          "like_count": 50,
-          "comment_count": 16,
-          "engagement_rate": 0.81,
-          "publish_date": "2024-04-26T06:28:03Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "Zennarin",
-      "channel_id": "UC9-HnwRack7iI3iSiSVfzOQ",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "dcdVwDFZQdM",
-          "title": "💰แชร์ประสบการณ์สอบ IC License P1,P2,P3 | รวดเดียวจบ เตรียมตัวแค่ 12 ชม.  เท่านั้น!! by Kak TRD",
-          "thumbnail_url": "https://i.ytimg.com/vi/dcdVwDFZQdM/hqdefault.jpg",
-          "duration_seconds": 746,
-          "view_count": 27760,
-          "like_count": 774,
-          "comment_count": 49,
-          "engagement_rate": 2.96,
-          "publish_date": "2022-01-25T09:30:13Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "ติวโค้งสุดท้ายก่อนสอบ",
-      "channel_id": "UCid4JgXfQSi8esMqY0dC8Jg",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "eRrfMaCjwpA",
-          "title": "ติวสอบ IC License สรุปในสรุป Part 1",
-          "thumbnail_url": "https://i.ytimg.com/vi/eRrfMaCjwpA/maxresdefault.jpg",
-          "duration_seconds": 1022,
-          "view_count": 11504,
-          "like_count": 248,
-          "comment_count": 7,
-          "engagement_rate": 2.22,
-          "publish_date": "2024-02-08T04:34:31Z"
-        },
-        {
-          "video_id": "IFyeEnD2wuM",
-          "title": "ติวสอบ IC License สรุปในสรุป Part 2",
-          "thumbnail_url": "https://i.ytimg.com/vi/IFyeEnD2wuM/maxresdefault.jpg",
-          "duration_seconds": 1076,
-          "view_count": 5031,
-          "like_count": 84,
+          "video_id": "KLxA2-9pz5c",
+          "title": "ATP Academy | ติวสอบ IC หมวดที่ 3 [บทที่ 1] ภาพรวมเกี่ยวกับตราสารทุนและหุ้นสามัญ",
+          "thumbnail_url": "https://i.ytimg.com/vi/KLxA2-9pz5c/maxresdefault.jpg",
+          "duration_seconds": 1760,
+          "view_count": 4131,
+          "like_count": 23,
           "comment_count": 2,
-          "engagement_rate": 1.71,
-          "publish_date": "2024-02-08T05:01:36Z"
+          "engagement_rate": 0.61,
+          "publish_date": "2024-04-29T10:00:12Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "สถาบันฝึกอบรม สมาคมบริษัทหลักทรัพย์ไทย (ATI)",
+      "channel_id": "UC-QGsm2mc9QW_JthGDf3nLg",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "M8TTSqPo4b0",
+          "title": "IC License คืออะไร? แล้ว P1 P2 P3 ต่างกันยังไง? สรุปให้เข้าใจในคลิปเดียว",
+          "thumbnail_url": "https://i.ytimg.com/vi/M8TTSqPo4b0/maxresdefault.jpg",
+          "duration_seconds": 95,
+          "view_count": 3203,
+          "like_count": 61,
+          "comment_count": 0,
+          "engagement_rate": 1.9,
+          "publish_date": "2026-04-23T04:31:43Z"
         },
         {
-          "video_id": "HYjpwprsIXM",
-          "title": "ติวสอบ IC License สรุปในสรุป Part 3",
-          "thumbnail_url": "https://i.ytimg.com/vi/HYjpwprsIXM/maxresdefault.jpg",
-          "duration_seconds": 1570,
-          "view_count": 6813,
-          "like_count": 103,
-          "comment_count": 6,
-          "engagement_rate": 1.6,
-          "publish_date": "2024-02-08T05:39:35Z"
+          "video_id": "nW_UvkIqfEE",
+          "title": "[ Teaser คุณจักรพันธ์ (อ.นัท) ] คอร์สติว IC Plain (P1) ผ่านระบบ E-Learning",
+          "thumbnail_url": "https://i.ytimg.com/vi/nW_UvkIqfEE/maxresdefault.jpg",
+          "duration_seconds": 210,
+          "view_count": 12850,
+          "like_count": 49,
+          "comment_count": 0,
+          "engagement_rate": 0.38,
+          "publish_date": "2022-04-07T07:50:28Z"
+        },
+        {
+          "video_id": "DVGa4p0ngo8",
+          "title": "[ Teaser คุณทรงชัย (อ.ซ้ง) ] คอร์สติว IC Plain (P1) ผ่านระบบ E-Learning",
+          "thumbnail_url": "https://i.ytimg.com/vi/DVGa4p0ngo8/maxresdefault.jpg",
+          "duration_seconds": 277,
+          "view_count": 12178,
+          "like_count": 37,
+          "comment_count": 0,
+          "engagement_rate": 0.3,
+          "publish_date": "2022-04-07T07:50:26Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "Boom Leverage",
+      "channel_id": "UCLvC8_5vj-HCNdhJ7uN6zxA",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "05qFFVLetZo",
+          "title": "IC P2 ผิดได้แค่ 7 ข้อ — และข้อสอบเปลี่ยนเนื้อหาตั้งแต่ปี 2569 แล้ว",
+          "thumbnail_url": "https://i.ytimg.com/vi/05qFFVLetZo/maxresdefault.jpg",
+          "duration_seconds": 172,
+          "view_count": 215,
+          "like_count": 0,
+          "comment_count": 1,
+          "engagement_rate": 0.47,
+          "publish_date": "2026-10-05T21:54:05Z"
+        },
+        {
+          "video_id": "1J5tihC5Zz8",
+          "title": "ตะลุยโจทย์ IC License P1 หมวด 1 — เฉลยพร้อมอธิบายครบ (มือใหม่เริ่มที่นี่)",
+          "thumbnail_url": "https://i.ytimg.com/vi/1J5tihC5Zz8/maxresdefault.jpg",
+          "duration_seconds": 5088,
+          "view_count": 19237,
+          "like_count": 424,
+          "comment_count": 16,
+          "engagement_rate": 2.29,
+          "publish_date": "2021-05-23T12:30:11Z"
+        },
+        {
+          "video_id": "LIqSWgc8D3M",
+          "title": "เทคนิคสอบ IC License P1 ผ่านรอบเดียว — ติวเข้มก่อนสอบจริง (ครบทุกจุดที่มักออก)",
+          "thumbnail_url": "https://i.ytimg.com/vi/LIqSWgc8D3M/maxresdefault.jpg",
+          "duration_seconds": 789,
+          "view_count": 5161,
+          "like_count": 60,
+          "comment_count": 4,
+          "engagement_rate": 1.24,
+          "publish_date": "2021-05-21T12:30:16Z"
         }
       ]
     },
@@ -375,10 +317,10 @@
           "title": "สอบ IC ให้ผ่านภายในครั้งเดียว พร้อมแนวข้อสอบ (เวลาน้อย)",
           "thumbnail_url": "https://i.ytimg.com/vi/SV1hNSEMvkc/maxresdefault.jpg",
           "duration_seconds": 355,
-          "view_count": 15674,
+          "view_count": 15691,
           "like_count": 556,
           "comment_count": 33,
-          "engagement_rate": 3.76,
+          "engagement_rate": 3.75,
           "publish_date": "2024-09-24T00:00:15Z"
         }
       ]
@@ -393,11 +335,29 @@
           "title": "ติวสอบ IC หมวดที่ 2 จรรยาบรรณและจริยธรรม",
           "thumbnail_url": "https://i.ytimg.com/vi/OjJERUuHeVY/maxresdefault.jpg",
           "duration_seconds": 6350,
-          "view_count": 14518,
-          "like_count": 224,
+          "view_count": 14530,
+          "like_count": 225,
           "comment_count": 6,
-          "engagement_rate": 1.58,
+          "engagement_rate": 1.59,
           "publish_date": "2023-11-29T10:44:08Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "ติวโค้งสุดท้ายก่อนสอบ",
+      "channel_id": "UCid4JgXfQSi8esMqY0dC8Jg",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "eRrfMaCjwpA",
+          "title": "ติวสอบ IC License สรุปในสรุป Part 1",
+          "thumbnail_url": "https://i.ytimg.com/vi/eRrfMaCjwpA/maxresdefault.jpg",
+          "duration_seconds": 1022,
+          "view_count": 11515,
+          "like_count": 249,
+          "comment_count": 7,
+          "engagement_rate": 2.22,
+          "publish_date": "2024-02-08T04:34:31Z"
         }
       ]
     },
@@ -418,6 +378,17 @@
           "publish_date": "2021-05-31T13:01:21Z"
         },
         {
+          "video_id": "ToEInDrt7p4",
+          "title": "ตัวอย่างข้อสอบ IC Plain การวิเคราะห์หลักทรัพย์โดยใช้ปัจจัยทางเทคนิค",
+          "thumbnail_url": "https://i.ytimg.com/vi/ToEInDrt7p4/maxresdefault.jpg",
+          "duration_seconds": 1893,
+          "view_count": 2567,
+          "like_count": 32,
+          "comment_count": 7,
+          "engagement_rate": 1.52,
+          "publish_date": "2022-06-11T15:05:40Z"
+        },
+        {
           "video_id": "5WEO4iHlAx8",
           "title": "6 เทคนิคเตรียมตัวสอบ IC ให้ผ่าน (ติวสอบ IC Plain) + membership",
           "thumbnail_url": "https://i.ytimg.com/vi/5WEO4iHlAx8/maxresdefault.jpg",
@@ -427,17 +398,46 @@
           "comment_count": 7,
           "engagement_rate": 1.76,
           "publish_date": "2022-05-18T14:13:03Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "ThaiPFA",
+      "channel_id": "UCLFDCdJX1DyIIUGapeCIOjg",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "Cr7ini2GJaM",
+          "title": "ใบอนุญาต ผู้แนะนำการลงทุนด้านหลักทรัพย์ IC ผู้วางแผนการลงทุน IP คืออะไรทำงานอย่างไร ได้มาได้อย่างไร",
+          "thumbnail_url": "https://i.ytimg.com/vi/Cr7ini2GJaM/maxresdefault.jpg",
+          "duration_seconds": 183,
+          "view_count": 4518,
+          "like_count": 103,
+          "comment_count": 11,
+          "engagement_rate": 2.52,
+          "publish_date": "2023-09-27T00:00:03Z"
         },
         {
-          "video_id": "CwXghlGNGFs",
-          "title": "5 สาเหตุที่หลายคนสอบ IC ไม่ผ่านสักที(ติวสอบ IC Plain) + membership",
-          "thumbnail_url": "https://i.ytimg.com/vi/CwXghlGNGFs/maxresdefault.jpg",
-          "duration_seconds": 394,
-          "view_count": 1311,
-          "like_count": 21,
+          "video_id": "LZbH5FBLxNA",
+          "title": "เส้นทางสู่ IC และ  IP ที่ไม่ต้องรอใบปริญญา! I ThaiPFA รีวิว EP.9",
+          "thumbnail_url": "https://i.ytimg.com/vi/LZbH5FBLxNA/maxresdefault.jpg",
+          "duration_seconds": 379,
+          "view_count": 375,
+          "like_count": 10,
           "comment_count": 0,
-          "engagement_rate": 1.6,
-          "publish_date": "2022-05-18T13:56:06Z"
+          "engagement_rate": 2.67,
+          "publish_date": "2025-06-20T06:16:56Z"
+        },
+        {
+          "video_id": "59q1U85A3V4",
+          "title": "IC หรือ IP? CFP® หรือ AFPT™? ต่างกันยังไง? ใครเหมาะกับอะไร? I ThaiPFA News",
+          "thumbnail_url": "https://i.ytimg.com/vi/59q1U85A3V4/maxresdefault.jpg",
+          "duration_seconds": 120,
+          "view_count": 2921,
+          "like_count": 62,
+          "comment_count": 7,
+          "engagement_rate": 2.36,
+          "publish_date": "2025-04-11T09:53:16Z"
         }
       ]
     },
@@ -451,7 +451,7 @@
           "title": "สอบIC Plainผ่านแต่ไม่อยากขายประกัน #ที่ปรึกษาการลงทุน #การเงิน #การเงินการลงทุน #การเงินส่วนบุคคล",
           "thumbnail_url": "https://i.ytimg.com/vi/mJcndKOivLY/maxresdefault.jpg",
           "duration_seconds": 61,
-          "view_count": 6488,
+          "view_count": 6490,
           "like_count": 164,
           "comment_count": 4,
           "engagement_rate": 2.59,
@@ -469,10 +469,10 @@
           "title": "เตรียมตัวสอบ IC ต้องทำอย่างไรบ้าง? วันนี้ #financialacademy มีทริคดีๆมาแชร์กันค่า #shorts #การเงิน",
           "thumbnail_url": "https://i.ytimg.com/vi/tLRlOaovWvI/maxresdefault.jpg",
           "duration_seconds": 60,
-          "view_count": 5447,
+          "view_count": 5451,
           "like_count": 99,
           "comment_count": 1,
-          "engagement_rate": 1.84,
+          "engagement_rate": 1.83,
           "publish_date": "2024-11-09T15:50:13Z"
         }
       ]
@@ -487,83 +487,11 @@
           "title": "EP. 148 สอบ IC ยังไงให้ครั้งเดียวผ่าน",
           "thumbnail_url": "https://i.ytimg.com/vi/8vEzg-K03dg/maxresdefault.jpg",
           "duration_seconds": 547,
-          "view_count": 5415,
-          "like_count": 99,
+          "view_count": 5417,
+          "like_count": 100,
           "comment_count": 14,
-          "engagement_rate": 2.09,
+          "engagement_rate": 2.1,
           "publish_date": "2025-04-06T10:30:05Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "Boom Leverage",
-      "channel_id": "UCLvC8_5vj-HCNdhJ7uN6zxA",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "LIqSWgc8D3M",
-          "title": "เทคนิคสอบ IC License P1 ผ่านรอบเดียว — ติวเข้มก่อนสอบจริง (ครบทุกจุดที่มักออก)",
-          "thumbnail_url": "https://i.ytimg.com/vi/LIqSWgc8D3M/maxresdefault.jpg",
-          "duration_seconds": 789,
-          "view_count": 5158,
-          "like_count": 60,
-          "comment_count": 4,
-          "engagement_rate": 1.24,
-          "publish_date": "2021-05-21T12:30:16Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "สถาบันฝึกอบรม สมาคมบริษัทหลักทรัพย์ไทย (ATI)",
-      "channel_id": "UC-QGsm2mc9QW_JthGDf3nLg",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "M8TTSqPo4b0",
-          "title": "IC License คืออะไร? แล้ว P1 P2 P3 ต่างกันยังไง? สรุปให้เข้าใจในคลิปเดียว",
-          "thumbnail_url": "https://i.ytimg.com/vi/M8TTSqPo4b0/maxresdefault.jpg",
-          "duration_seconds": 95,
-          "view_count": 3195,
-          "like_count": 61,
-          "comment_count": 0,
-          "engagement_rate": 1.91,
-          "publish_date": "2026-04-23T04:31:43Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "คุยเรื่องเงิน Money Talk",
-      "channel_id": "UCkvVe4jz9Qo-UHeENFE_KSA",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "_N6zuyRkg60",
-          "title": "\"สอบ IC P3 ผ่านได้แบบไม่ต้องติว! อ่านเองยังไงให้สอบผ่าน\"",
-          "thumbnail_url": "https://i.ytimg.com/vi/_N6zuyRkg60/maxresdefault.jpg",
-          "duration_seconds": 142,
-          "view_count": 2689,
-          "like_count": 46,
-          "comment_count": 0,
-          "engagement_rate": 1.71,
-          "publish_date": "2025-05-09T15:16:42Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "Chumpoonut",
-      "channel_id": "UCUYi6tPyidBdcrAKyZbSKiw",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "lOSekWnxpYQ",
-          "title": "#กรุงเทพประกันชีวิต #ประกันชีวิต #ic #สอบic",
-          "thumbnail_url": "https://i.ytimg.com/vi/lOSekWnxpYQ/maxresdefault.jpg",
-          "duration_seconds": 79,
-          "view_count": 2355,
-          "like_count": 56,
-          "comment_count": 0,
-          "engagement_rate": 2.38,
-          "publish_date": "2025-06-07T12:55:41Z"
         }
       ]
     },
@@ -577,11 +505,76 @@
           "title": "สอบ IC License รอบเดียวผ่าน! เทคนิคจริงที่คนสอบติดใช้กัน",
           "thumbnail_url": "https://i.ytimg.com/vi/eZc62aHQD9E/maxresdefault.jpg",
           "duration_seconds": 920,
-          "view_count": 2299,
-          "like_count": 57,
+          "view_count": 2305,
+          "like_count": 58,
           "comment_count": 10,
-          "engagement_rate": 2.91,
+          "engagement_rate": 2.95,
           "publish_date": "2025-07-19T02:00:06Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "TAM nopmanie",
+      "channel_id": "UCEzK_TCYZUtEYApSgOwWoYQ",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "1hZ1ULmcF-c",
+          "title": "เตรียมตัวอย่างไรให้สอบผ่าน ? e-CPP วิชาชีพพัสดุ หลักสูตร IC ระดับกลาง",
+          "thumbnail_url": "https://i.ytimg.com/vi/1hZ1ULmcF-c/maxresdefault.jpg",
+          "duration_seconds": 860,
+          "view_count": 1360,
+          "like_count": 54,
+          "comment_count": 5,
+          "engagement_rate": 4.34,
+          "publish_date": "2026-09-12T04:49:39Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "ห้องนั่งเล่นการเงิน Financial Lounge",
+      "channel_id": "UCOP64e0h4tRkvLqEyES84Zw",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "dQqRmeYel9k",
+          "title": "รีวิวการสอบ IC plain และสรุปเนื้อหาเพื่อสอบ IC P2",
+          "thumbnail_url": "https://i.ytimg.com/vi/dQqRmeYel9k/maxresdefault.jpg",
+          "duration_seconds": 2582,
+          "view_count": 502,
+          "like_count": 10,
+          "comment_count": 4,
+          "engagement_rate": 2.79,
+          "publish_date": "2026-10-03T01:00:24Z"
+        },
+        {
+          "video_id": "8k6vBPX5PDQ",
+          "title": "สรุปหมวดที่ 1 IC plainสไตล์ ฟังเรื่อยๆ กรอกหูไปเพื่อจำได้",
+          "thumbnail_url": "https://i.ytimg.com/vi/8k6vBPX5PDQ/hqdefault.jpg",
+          "duration_seconds": 2252,
+          "view_count": 627,
+          "like_count": 8,
+          "comment_count": 0,
+          "engagement_rate": 1.28,
+          "publish_date": "2026-09-09T03:00:11Z"
+        }
+      ]
+    },
+    {
+      "channel_name": "วิทยาลัยบริหารธุรกิจนวัตกรรมและการบัญชี  DPU",
+      "channel_id": "UCqZhO9sC1VDmHoG-8viEgPg",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "4nSv_wrbb5Y",
+          "title": "รีวิวการสอบ IC License P1 ฉบับเด็กการเงิน ครั้งแรกก็ผ่าน! ทำยังไง? 💼",
+          "thumbnail_url": "https://i.ytimg.com/vi/4nSv_wrbb5Y/maxresdefault.jpg",
+          "duration_seconds": 232,
+          "view_count": 875,
+          "like_count": 4,
+          "comment_count": 2,
+          "engagement_rate": 0.69,
+          "publish_date": "2026-05-29T06:02:42Z"
         }
       ]
     },
@@ -600,82 +593,6 @@
           "comment_count": 2,
           "engagement_rate": 1.78,
           "publish_date": "2026-05-23T14:31:15Z"
-        },
-        {
-          "video_id": "QOYmMI0lPh0",
-          "title": "IC สามารถสอบผ่านได้ใน 1 เดือน",
-          "thumbnail_url": "https://i.ytimg.com/vi/QOYmMI0lPh0/maxresdefault.jpg",
-          "duration_seconds": 100,
-          "view_count": 1326,
-          "like_count": 28,
-          "comment_count": 1,
-          "engagement_rate": 2.19,
-          "publish_date": "2026-06-13T04:55:52Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "ห้องนั่งเล่นการเงิน Financial Lounge",
-      "channel_id": "UCOP64e0h4tRkvLqEyES84Zw",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "dQqRmeYel9k",
-          "title": "รีวิวการสอบ IC plain และสรุปเนื้อหาเพื่อสอบ IC P2",
-          "thumbnail_url": "https://i.ytimg.com/vi/dQqRmeYel9k/maxresdefault.jpg",
-          "duration_seconds": 2582,
-          "view_count": 497,
-          "like_count": 10,
-          "comment_count": 4,
-          "engagement_rate": 2.82,
-          "publish_date": "2026-10-03T01:00:24Z"
-        },
-        {
-          "video_id": "8k6vBPX5PDQ",
-          "title": "สรุปหมวดที่ 1 IC plainสไตล์ ฟังเรื่อยๆ กรอกหูไปเพื่อจำได้",
-          "thumbnail_url": "https://i.ytimg.com/vi/8k6vBPX5PDQ/hqdefault.jpg",
-          "duration_seconds": 2252,
-          "view_count": 622,
-          "like_count": 8,
-          "comment_count": 0,
-          "engagement_rate": 1.29,
-          "publish_date": "2026-09-09T03:00:11Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "จีแคร์ แชร์ประกัน",
-      "channel_id": "UC3ccjEYxt39c-2VZ3xHY3MA",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "XFj4_u36kFQ",
-          "title": "วิธีสอบ IC Licensed ให้ผ่าน #ผู้แนะนำการลงทุนตราสารทั่วไป",
-          "thumbnail_url": "https://i.ytimg.com/vi/XFj4_u36kFQ/maxresdefault.jpg",
-          "duration_seconds": 119,
-          "view_count": 363,
-          "like_count": 11,
-          "comment_count": 0,
-          "engagement_rate": 3.03,
-          "publish_date": "2026-10-12T09:00:16Z"
-        }
-      ]
-    },
-    {
-      "channel_name": "Tutor Field",
-      "channel_id": "UCQplxussUCrTkEPwndOPCMw",
-      "is_own_channel": false,
-      "videos": [
-        {
-          "video_id": "ru-R2SdpsOQ",
-          "title": "‼️ อยากสอบผ่าน IC Plain รอบเดียว ทำอย่างไร ‼️",
-          "thumbnail_url": "https://i.ytimg.com/vi/ru-R2SdpsOQ/maxresdefault.jpg",
-          "duration_seconds": 119,
-          "view_count": 97,
-          "like_count": 0,
-          "comment_count": 0,
-          "engagement_rate": 0.0,
-          "publish_date": "2026-10-01T12:23:53Z"
         }
       ]
     },
@@ -698,6 +615,24 @@
       ]
     },
     {
+      "channel_name": "Sukhumalinee",
+      "channel_id": "UC9UCdtEHLvk7fNaX05oSvpw",
+      "is_own_channel": false,
+      "videos": [
+        {
+          "video_id": "emPeLENM-48",
+          "title": "เฉลยละเอียดแนวข้อสอบ IC ข้อ 1,2",
+          "thumbnail_url": "https://i.ytimg.com/vi/emPeLENM-48/maxresdefault.jpg",
+          "duration_seconds": 442,
+          "view_count": 30,
+          "like_count": 1,
+          "comment_count": 0,
+          "engagement_rate": 3.33,
+          "publish_date": "2026-06-29T18:22:51Z"
+        }
+      ]
+    },
+    {
       "channel_name": "FinancePass",
       "channel_id": "UCmi7qAyWo8GtZjEcI4xggzQ",
       "is_own_channel": false,
@@ -707,10 +642,10 @@
           "title": "ติวสอบ IC License ฟังยาว 40 นาที ปูพื้น IC Plain P1 เริ่มจากศูนย์ | FinancePass",
           "thumbnail_url": "https://i.ytimg.com/vi/yMb_LO8Apuc/maxresdefault.jpg",
           "duration_seconds": 2393,
-          "view_count": 8,
+          "view_count": 19,
           "like_count": 0,
           "comment_count": 1,
-          "engagement_rate": 12.5,
+          "engagement_rate": 5.26,
           "publish_date": "2026-12-24T03:08:19Z"
         }
       ]
@@ -722,10 +657,10 @@
       "title": "หุ้นสามัญ หุ้นบุริมสิทธิ ต่างกันอย่างไร | ติว IC License (IC Plain P1) หมวด 3 บท 3.1",
       "thumbnail_url": "https://i.ytimg.com/vi/NRkPa5NQ1B8/maxresdefault.jpg",
       "duration_seconds": 674,
-      "view_count": 2,
+      "view_count": 3,
       "like_count": 0,
       "comment_count": 1,
-      "engagement_rate": 50.0,
+      "engagement_rate": 33.33,
       "publish_date": "2026-12-23T04:18:43Z",
       "channel_id": "UCmi7qAyWo8GtZjEcI4xggzQ",
       "channel_name": "FinancePass",
@@ -736,7 +671,7 @@
       "title": "สอบ IC ได้ 80 คะแนน แต่ไม่ผ่าน? แจกสูตร 3 Mock หาจุดอ่อนก่อนสอบจริง",
       "thumbnail_url": "https://i.ytimg.com/vi/DPjQL-rSedw/maxresdefault.jpg",
       "duration_seconds": 112,
-      "view_count": 9,
+      "view_count": 10,
       "like_count": 0,
       "comment_count": 0,
       "engagement_rate": 0.0,
@@ -750,7 +685,7 @@
       "title": "ติวสอบ ICplain ICcomplexP2 ICComplexP3 ระบบ VDO ครบทั้งเนื้อหา ตะลุยโจทย์ ฝึกทำtest เท่าของจริง",
       "thumbnail_url": "https://i.ytimg.com/vi/pwsbpvGJvPQ/maxresdefault.jpg",
       "duration_seconds": 60,
-      "view_count": 11,
+      "view_count": 13,
       "like_count": 0,
       "comment_count": 0,
       "engagement_rate": 0.0,
@@ -764,7 +699,7 @@
       "title": "สรุป IC P1 บทที่ 2",
       "thumbnail_url": "https://i.ytimg.com/vi/r6S6BwmP7w0/maxresdefault.jpg",
       "duration_seconds": 945,
-      "view_count": 9,
+      "view_count": 13,
       "like_count": 0,
       "comment_count": 0,
       "engagement_rate": 0.0,
@@ -778,10 +713,10 @@
       "title": "Fair Dealing คืออะไร ขายกองทุนแบบไหนถึงเป็นธรรม | ติว IC License (IC Plain P1) หมวด 2",
       "thumbnail_url": "https://i.ytimg.com/vi/Ez81OmJB8q8/maxresdefault.jpg",
       "duration_seconds": 608,
-      "view_count": 4,
+      "view_count": 5,
       "like_count": 0,
       "comment_count": 1,
-      "engagement_rate": 25.0,
+      "engagement_rate": 20.0,
       "publish_date": "2026-12-18T12:00:32Z",
       "channel_id": "UCmi7qAyWo8GtZjEcI4xggzQ",
       "channel_name": "FinancePass",
@@ -792,38 +727,24 @@
       "title": "สรุป  IC P1 บทที่ 1",
       "thumbnail_url": "https://i.ytimg.com/vi/jsb5hw7aj2o/maxresdefault.jpg",
       "duration_seconds": 630,
-      "view_count": 17,
+      "view_count": 18,
       "like_count": 2,
       "comment_count": 0,
-      "engagement_rate": 11.76,
+      "engagement_rate": 11.11,
       "publish_date": "2026-12-16T13:29:29Z",
       "channel_id": "UCBBD0FvldSrgS9pArne3twQ",
       "channel_name": "Mr.HelloEverybody",
       "video_url": "https://www.youtube.com/watch?v=jsb5hw7aj2o"
     },
     {
-      "video_id": "BsUdGlV1CiQ",
-      "title": "IC Plain → IC Complex 1 สอบแค่ P2 + P3 | ก่อนค่าสอบ-ค่าซ้อมขึ้น เม.ย. 70",
-      "thumbnail_url": "https://i.ytimg.com/vi/BsUdGlV1CiQ/maxresdefault.jpg",
-      "duration_seconds": 163,
-      "view_count": 33,
-      "like_count": 2,
-      "comment_count": 1,
-      "engagement_rate": 9.09,
-      "publish_date": "2026-12-16T06:53:11Z",
-      "channel_id": "UCLvC8_5vj-HCNdhJ7uN6zxA",
-      "channel_name": "Boom Leverage",
-      "video_url": "https://www.youtube.com/watch?v=BsUdGlV1CiQ"
-    },
-    {
       "video_id": "RC1OZzwcsGU",
       "title": "ตลาดเงิน ตลาดทุน ต่างกันอย่างไร | ติว IC License (IC Plain P1) บท 1.2",
       "thumbnail_url": "https://i.ytimg.com/vi/RC1OZzwcsGU/maxresdefault.jpg",
       "duration_seconds": 617,
-      "view_count": 20,
+      "view_count": 22,
       "like_count": 0,
       "comment_count": 1,
-      "engagement_rate": 5.0,
+      "engagement_rate": 4.55,
       "publish_date": "2026-12-16T03:41:05Z",
       "channel_id": "UCmi7qAyWo8GtZjEcI4xggzQ",
       "channel_name": "FinancePass",
@@ -834,10 +755,10 @@
       "title": "ตลาดแรก ตลาดรอง คืออะไร เงินไปที่ใคร | ติว IC License (IC Plain P1) บท 1.1",
       "thumbnail_url": "https://i.ytimg.com/vi/shW5YmJ1NQI/maxresdefault.jpg",
       "duration_seconds": 497,
-      "view_count": 8,
+      "view_count": 10,
       "like_count": 0,
       "comment_count": 1,
-      "engagement_rate": 12.5,
+      "engagement_rate": 10.0,
       "publish_date": "2026-12-16T03:40:48Z",
       "channel_id": "UCmi7qAyWo8GtZjEcI4xggzQ",
       "channel_name": "FinancePass",
@@ -848,10 +769,10 @@
       "title": "ติวสอบกีตาร์ไฟฟ้า วิทยาลัยดุริยางคศิลป์ มหาวิทยาลัยมหิดล - TJ Music Studio สอนดนตรีศาลายา",
       "thumbnail_url": "https://i.ytimg.com/vi/sZHxpPFHP4w/maxresdefault.jpg",
       "duration_seconds": 60,
-      "view_count": 95,
+      "view_count": 96,
       "like_count": 1,
       "comment_count": 1,
-      "engagement_rate": 2.11,
+      "engagement_rate": 2.08,
       "publish_date": "2026-12-02T16:40:55Z",
       "channel_id": "UCI0HPzRoYIUNsxX64h2PdTg",
       "channel_name": "TJ Music Studio สอนดนตรีศาลายา พุทธมณฑล สาย 5",
@@ -884,128 +805,58 @@
       "channel_id": "UCQplxussUCrTkEPwndOPCMw",
       "channel_name": "Tutor Field",
       "video_url": "https://www.youtube.com/watch?v=NKlR5545URg"
-    },
-    {
-      "video_id": "3m_OneimHYg",
-      "title": "13 พฤศจิกายน 2569",
-      "thumbnail_url": "https://i.ytimg.com/vi/3m_OneimHYg/maxresdefault.jpg",
-      "duration_seconds": 122,
-      "view_count": 46,
-      "like_count": 1,
-      "comment_count": 0,
-      "engagement_rate": 2.17,
-      "publish_date": "2026-11-13T07:40:32Z",
-      "channel_id": "UCQplxussUCrTkEPwndOPCMw",
-      "channel_name": "Tutor Field",
-      "video_url": "https://www.youtube.com/watch?v=3m_OneimHYg"
-    },
-    {
-      "video_id": "OI3zZXQu76k",
-      "title": "IC Complex 1 ครบ P1 P2 P3 + เครื่องคิดเลข ฿1,169",
-      "thumbnail_url": "https://i.ytimg.com/vi/OI3zZXQu76k/maxresdefault.jpg",
-      "duration_seconds": 189,
-      "view_count": 59,
-      "like_count": 0,
-      "comment_count": 1,
-      "engagement_rate": 1.69,
-      "publish_date": "2026-10-26T05:31:41Z",
-      "channel_id": "UCLvC8_5vj-HCNdhJ7uN6zxA",
-      "channel_name": "Boom Leverage",
-      "video_url": "https://www.youtube.com/watch?v=OI3zZXQu76k"
-    },
-    {
-      "video_id": "TxUpG6luS7E",
-      "title": "นี่คือเทคนิคที่ทำให้ผมมสอบ IC ผ่านในครั้งแรก",
-      "thumbnail_url": "https://i.ytimg.com/vi/TxUpG6luS7E/maxresdefault.jpg",
-      "duration_seconds": 430,
-      "view_count": 9,
-      "like_count": 0,
-      "comment_count": 0,
-      "engagement_rate": 0.0,
-      "publish_date": "2026-10-16T16:52:47Z",
-      "channel_id": "UCmqfcSksLtBtTzW0NG7ISfQ",
-      "channel_name": "Gojomaster",
-      "video_url": "https://www.youtube.com/watch?v=TxUpG6luS7E"
-    },
-    {
-      "video_id": "1hZ1ULmcF-c",
-      "title": "เตรียมตัวอย่างไรให้สอบผ่าน ? e-CPP วิชาชีพพัสดุ หลักสูตร IC ระดับกลาง",
-      "thumbnail_url": "https://i.ytimg.com/vi/1hZ1ULmcF-c/maxresdefault.jpg",
-      "duration_seconds": 860,
-      "view_count": 1360,
-      "like_count": 54,
-      "comment_count": 5,
-      "engagement_rate": 4.34,
-      "publish_date": "2026-09-12T04:49:39Z",
-      "channel_id": "UCEzK_TCYZUtEYApSgOwWoYQ",
-      "channel_name": "TAM nopmanie",
-      "video_url": "https://www.youtube.com/watch?v=1hZ1ULmcF-c"
-    },
-    {
-      "video_id": "ojfcdrvkGMM",
-      "title": "อยากเป็น ผู้แนะนำการลงทุน (IC )  ผู้วางแผนการลงทุน (IP Planner) ทำอย่างไร",
-      "thumbnail_url": "https://i.ytimg.com/vi/ojfcdrvkGMM/maxresdefault.jpg",
-      "duration_seconds": 1617,
-      "view_count": 57,
-      "like_count": 1,
-      "comment_count": 0,
-      "engagement_rate": 1.75,
-      "publish_date": "2026-07-18T01:00:22Z",
-      "channel_id": "UC_Mb9rEBYHGcBI_QCKjfs0Q",
-      "channel_name": "บุปผาแห่งชีวิต",
-      "video_url": "https://www.youtube.com/watch?v=ojfcdrvkGMM"
     }
   ],
   "insights": [
     {
       "type": "title_pattern",
       "icon": "🏆",
-      "tip": "Videos with \"EP\" in the title average 2.1x more views than the niche average",
-      "evidence": "Avg views with keyword: 60,423 vs. overall avg: 28,819"
+      "tip": "Videos with \"หมวด\" in the title average 2.0x more views than the niche average",
+      "evidence": "Avg views with keyword: 40,771 vs. overall avg: 20,165"
     },
     {
       "type": "timing",
       "icon": "📅",
-      "tip": "Videos posted on Monday average the highest views in this niche",
-      "evidence": "Avg views on Monday: 47,345 (based on 10 videos)"
+      "tip": "Videos posted on Wednesday average the highest views in this niche",
+      "evidence": "Avg views on Wednesday: 45,013 (based on 7 videos)"
     },
     {
       "type": "engagement",
       "icon": "🔥",
       "tip": "FinancePass drives the most audience interaction — study their format and CTA style",
-      "evidence": "Avg engagement rate: 12.5% (likes + comments ÷ views)"
+      "evidence": "Avg engagement rate: 5.26% (likes + comments ÷ views)"
     },
     {
       "type": "content_gap",
       "icon": "🎯",
       "tip": "Top search results use \"ติว\" frequently — your recent videos don't",
-      "evidence": "Missing keywords from your titles: ติว, สรุป, เทคนิค, หมวด"
+      "evidence": "Missing keywords from your titles: ติว, สรุป, ผ่าน, เทคนิค"
     },
     {
       "type": "video_length",
       "icon": "⏱",
-      "tip": "Top-performing videos average 47m — longer than lower-performing ones (15m)",
-      "evidence": "Top 20% avg length: 47m | Bottom 50% avg length: 15m"
+      "tip": "Top-performing videos average 43m — longer than lower-performing ones (14m)",
+      "evidence": "Top 20% avg length: 43m | Bottom 50% avg length: 14m"
     }
   ],
   "audience_questions": [
     {
-      "text": "มีข้อสอบให้โหลดด้วยไหมคะ 😊",
+      "text": "⚠ อัปเดตสำหรับคนสอบปี 2569: คลิปนี้อัดไว้ตั้งแต่ปี 2564 ปัจจุบันเกณฑ์ ก.ล.ต. และกฎหมายเปลี่ยนไปหลายจุดแล้วครับ (เช่น ผู้เริ่มก่อการตั้งบริษัทเหลือ 2 คน, Circuit Breaker 3 ระดับ) ผมได้ทำระบบฝึกทำข้อสอบชุดใหม่ล่าสุด IC P1 Practice Lab 2026 (Mock 100 ข้อ จับเวลา สุ่มตัวเลขใหม่ทุกรอบ) ไว้ให้แล้ว ไปดูคลิปอัปเดตและทดลองทำโจทย์เกณฑ์ใหม่ได้ที่นี่ครับ 👉 <a href=\"https://www.youtube.com/watch?v=19Lu7doa6Pk\">https://youtu.be/19Lu7doa6Pk</a> หรือเข้าเว็บ <a href=\"https://lab.boomleverage.com/w/ic-p1\">https://lab.boomleverage.com/w/ic-p1</a>",
       "likes": 0,
       "is_question": true,
-      "published_at": "2026-09-27T02:08:30Z",
-      "age_days": 89,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
+      "published_at": "2026-10-06T09:29:59Z",
+      "age_days": 80,
+      "video_id": "1J5tihC5Zz8",
+      "video_title": "ตะลุยโจทย์ IC License P1 หมวด 1 — เฉลยพร้อมอธิบายครบ (มือใหม่เริ่มที่นี่)",
+      "channel_name": "Boom Leverage",
+      "video_url": "https://www.youtube.com/watch?v=1J5tihC5Zz8"
     },
     {
       "text": "อาจารย์มีเป็นหนังสือหรือชีทจำหน่ายไหมค่ะ",
       "likes": 0,
       "is_question": true,
       "published_at": "2026-09-17T03:13:40Z",
-      "age_days": 98,
+      "age_days": 99,
       "video_id": "y5I7HqXqtC8",
       "video_title": "IC Plain หมวดที่ 1 บทที่ 1 : Smart Wealth อ.ยีน EP.2",
       "channel_name": "Gene Panupong",
@@ -1016,106 +867,40 @@
       "likes": 0,
       "is_question": true,
       "published_at": "2026-07-25T13:08:53Z",
-      "age_days": 152,
+      "age_days": 153,
       "video_id": "oT0keVyln-g",
       "video_title": "ตะลุยโจทย์แนวข้อสอบ IC License | EP.1 IC Plain ชุดที่ 1 (แนวข้อสอบจริง)",
       "channel_name": "Parinya Academy",
       "video_url": "https://www.youtube.com/watch?v=oT0keVyln-g"
     },
     {
-      "text": "ปัจจุบัน เป็นทำงานสาย tech เบื่องต้นสนใจ IC ครับ มีแนวทางแนะนำไหมครับ",
-      "likes": 2,
-      "is_question": true,
-      "published_at": "2026-07-22T04:24:23Z",
-      "age_days": 155,
-      "video_id": "0vDlW7dFCoE",
-      "video_title": "อยากเป็น IC หรือ IP ต้องเริ่มจากตรงไหน? 🎯",
-      "channel_name": "ThaiPFA",
-      "video_url": "https://www.youtube.com/watch?v=0vDlW7dFCoE"
-    },
-    {
-      "text": "มีหนังสือแนวข้อสอบแนะนำไหมคะ",
-      "likes": 0,
-      "is_question": true,
-      "published_at": "2026-06-28T06:14:04Z",
-      "age_days": 179,
-      "video_id": "y5I7HqXqtC8",
-      "video_title": "IC Plain หมวดที่ 1 บทที่ 1 : Smart Wealth อ.ยีน EP.2",
-      "channel_name": "Gene Panupong",
-      "video_url": "https://www.youtube.com/watch?v=y5I7HqXqtC8"
-    },
-    {
-      "text": "ขอบคุณอ.นุ่นมากนะคะ เข้ามาติวครบทุก Ep สอบรอบเดียวผ่านเลยค่ะ❤🙏🙏สอบเมื่อวันที่ 20/12/69",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-12-21T05:52:45Z",
-      "age_days": 3,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
-      "text": "ดูจบ4คลิป ตั้งใจดู2รอบ สอบผ่านจริงๆ  และข้อสอบมีข้อเหมือนในคลิปด้วย ขอบคุณนะคะ😊",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-11-08T23:48:08Z",
-      "age_days": 46,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
-      "text": "แวะมาขอบคุณค่ะวันนี้ไปสอบแล้ว ผ่านค่ะ77/100❤",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-11-08T15:12:07Z",
-      "age_days": 46,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
       "text": "Ep1 กับ2 ไม่เห็นตรงเลยครับ คำถาทเดียวกัน งง",
       "likes": 0,
       "is_question": false,
       "published_at": "2026-11-06T07:12:52Z",
-      "age_days": 48,
+      "age_days": 49,
       "video_id": "D9kInv67NqQ",
       "video_title": "ตะลุยโจทย์แนวข้อสอบ IC License | EP.2 IC Plain ชุดที่ 2 (Update 2566)",
       "channel_name": "Parinya Academy",
       "video_url": "https://www.youtube.com/watch?v=D9kInv67NqQ"
     },
     {
-      "text": "ขอบคุณครับ คุณนุ่น<br>ดูทุกอีพีสอนดีมาก<br>เข้าใจดีมาก<br>18/10/69ไปสอบมาแล้วได้เป็นตัวแทนแล้วครับ <br>ขอบคุณมากครับ",
+      "text": "ขอบคุณ​มาก​คะ",
       "likes": 0,
       "is_question": false,
-      "published_at": "2026-10-26T06:54:13Z",
-      "age_days": 59,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
-      "text": "รบกวนครับผมงงแบบฝึกข้อ 7 คำตอบ ทำใมบอกข้อ ง.เป็นคำตอบที่ถูก ทั้งที่ สมศรีไม่ได้กล่าวร้ายบริษัทอื่น  ข้อนี้ผมตอบ ข. ผมงงครับ",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-10-24T03:58:16Z",
-      "age_days": 61,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
+      "published_at": "2026-11-05T00:47:21Z",
+      "age_days": 51,
+      "video_id": "OjJERUuHeVY",
+      "video_title": "ติวสอบ IC หมวดที่ 2 จรรยาบรรณและจริยธรรม",
+      "channel_name": "petcharat official",
+      "video_url": "https://www.youtube.com/watch?v=OjJERUuHeVY"
     },
     {
       "text": "ขอบคุณค่ะ สอนดีมากๆเลยค่ะ",
       "likes": 0,
       "is_question": false,
       "published_at": "2026-10-15T13:00:23Z",
-      "age_days": 70,
+      "age_days": 71,
       "video_id": "1P2smTVWtnk",
       "video_title": "สรุปข้อสอบ IC License | Plain Product หมวดที่ 1 (พร้อมสอบใน 1 ชั่วโมง)",
       "channel_name": "Parinya Academy",
@@ -1126,106 +911,62 @@
       "likes": 1,
       "is_question": false,
       "published_at": "2026-10-13T04:42:16Z",
-      "age_days": 72,
+      "age_days": 73,
       "video_id": "y5I7HqXqtC8",
       "video_title": "IC Plain หมวดที่ 1 บทที่ 1 : Smart Wealth อ.ยีน EP.2",
       "channel_name": "Gene Panupong",
       "video_url": "https://www.youtube.com/watch?v=y5I7HqXqtC8"
     },
     {
+      "text": "ขอบคุณมากครับ. และยินดีกับน้องด้วยนะครับ",
+      "likes": 1,
+      "is_question": false,
+      "published_at": "2026-10-07T01:06:52Z",
+      "age_days": 80,
+      "video_id": "SV1hNSEMvkc",
+      "video_title": "สอบ IC ให้ผ่านภายในครั้งเดียว พร้อมแนวข้อสอบ (เวลาน้อย)",
+      "channel_name": "Film Growth Journey ",
+      "video_url": "https://www.youtube.com/watch?v=SV1hNSEMvkc"
+    },
+    {
       "text": "สอนดีครับ สนุกน่าเรียน",
       "likes": 0,
       "is_question": false,
       "published_at": "2026-09-25T11:48:08Z",
-      "age_days": 90,
+      "age_days": 91,
       "video_id": "m0nMtE2p2gU",
       "video_title": "IC Plain : หมวดที่ 1_บทที่ 1 และ บทที่ 2 - อ.ดวงดี",
       "channel_name": "AIMC Knowledge",
       "video_url": "https://www.youtube.com/watch?v=m0nMtE2p2gU"
     },
     {
-      "text": "ขอบคุณมากนะคะ ฟังทั้ง4ep สอบผ่านรอบแรกเลย🎉🎉",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-08-19T13:56:27Z",
-      "age_days": 127,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
-      "text": "ผมผ่านทั้งหมด(ล้อเล่น)5555555",
+      "text": "เอกสารเรียน จำแนกมาเข้าใจง่ายมากๆค่ะ คนที่ไม่เรียนการเงินมา เนื้อหาอัดแน่น จับต้นชนปลายไม่ถูก เจอเอกสารการตอนทำตารางแบ่งแบบนี้ เข้าใจง่าย 👍🏻",
       "likes": 1,
       "is_question": false,
-      "published_at": "2026-08-17T13:09:44Z",
-      "age_days": 129,
-      "video_id": "V7OrWg5EVsY",
-      "video_title": "รู้จักใบอนุญาตผู้แนะนำการลงทุน หรือ IC License และใบอนุญาตผู้วางแผนการลงทุน หรือ IP License |ThaiPFA",
-      "channel_name": "ThaiPFA",
-      "video_url": "https://www.youtube.com/watch?v=V7OrWg5EVsY"
-    },
-    {
-      "text": "วันนี้สอบผ่านแล้วจ้า ขอบคุณมากค่ะ ถึงข้อสอบจะมาสลับมั่วซั่วแค่ไหนยังอุตส่าเกือบเต็ม😂 เทคนิคที่สอนมาช่วยชีวิตล้วนๆ",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-08-16T14:40:37Z",
-      "age_days": 130,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
-      "text": "ขอบคุณมากๆนะคะ วันนี้ไปสอบมา 4/8/69 คลิปดีและเข้าใจง่ายมากๆค่ะ ฟังคลิปจบทุกEP สอบผ่านรอบแรกแบบชิวๆเลยค่ะ",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-08-04T03:06:17Z",
-      "age_days": 142,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
+      "published_at": "2026-09-11T12:22:45Z",
+      "age_days": 105,
+      "video_id": "7aoSxxmZAJc",
+      "video_title": "สรุปข้อสอบ IC License | Plain Product หมวดที่ 3 | EP.1 ตราสารทุนและหุ้นสามัญ (ครบจบใน 1 ชั่วโมง)",
+      "channel_name": "Parinya Academy",
+      "video_url": "https://www.youtube.com/watch?v=7aoSxxmZAJc"
     },
     {
       "text": "อธิบายได้เข้าใจเห็นภาพชัดเจนมากค่ะ ขอบคุณนะคะ",
       "likes": 0,
       "is_question": false,
       "published_at": "2026-07-20T15:14:52Z",
-      "age_days": 157,
+      "age_days": 158,
       "video_id": "m0nMtE2p2gU",
       "video_title": "IC Plain : หมวดที่ 1_บทที่ 1 และ บทที่ 2 - อ.ดวงดี",
       "channel_name": "AIMC Knowledge",
       "video_url": "https://www.youtube.com/watch?v=m0nMtE2p2gU"
     },
     {
-      "text": "แวะมาขอบคุณครูนุ่น วันนี้19ก.ค.69 พึ่งสอบผ่านสดๆ ครั้งแรกผ่านเลย ได้90คะแนน 🎉 คุณครูสอนออกหมดเลย แนะนำเพื่อนๆเลยค่ะ",
-      "likes": 2,
-      "is_question": false,
-      "published_at": "2026-07-19T14:09:46Z",
-      "age_days": 158,
-      "video_id": "xjzthMHAQsY",
-      "video_title": "Tutoring  📝 | EP.1| ติวสอบใบอนุญาตตัวแทนประกันชีวิต | หัวข้อ : จรรยาบรรณตัวแทน",
-      "channel_name": "ขออนุญาตขายประกัน",
-      "video_url": "https://www.youtube.com/watch?v=xjzthMHAQsY"
-    },
-    {
-      "text": "สอนเข้าใจดีมากเลยครับ ขอขอบคุณมากครับ",
-      "likes": 0,
-      "is_question": false,
-      "published_at": "2026-07-16T06:34:40Z",
-      "age_days": 161,
-      "video_id": "xDpvic3xfXI",
-      "video_title": "IC Plain : หมวดที่ 3_ความรู้เกี่ยวกับผลิตภัณฑ์ตลาดทุน : ตราสารทั่วไป Part 1_อ.ดวงดี",
-      "channel_name": "AIMC Knowledge",
-      "video_url": "https://www.youtube.com/watch?v=xDpvic3xfXI"
-    },
-    {
       "text": "ยังใช้ได้อยู่มั้ยคะตอนนี้เค้าเปลี่ยนข้อสอบไปหรือยังคะ",
       "likes": 0,
       "is_question": false,
       "published_at": "2026-07-09T06:06:51Z",
-      "age_days": 168,
+      "age_days": 169,
       "video_id": "1P2smTVWtnk",
       "video_title": "สรุปข้อสอบ IC License | Plain Product หมวดที่ 1 (พร้อมสอบใน 1 ชั่วโมง)",
       "channel_name": "Parinya Academy",
@@ -1236,7 +977,7 @@
       "likes": 4,
       "is_question": false,
       "published_at": "2026-07-08T13:15:21Z",
-      "age_days": 169,
+      "age_days": 170,
       "video_id": "HoTkemtnEsg",
       "video_title": "IC Plain เทคนิคสอบผ่าน : Smart Wealth อ.ยีน EP.1",
       "channel_name": "Gene Panupong",
@@ -1247,7 +988,7 @@
       "likes": 0,
       "is_question": false,
       "published_at": "2026-07-08T13:17:52Z",
-      "age_days": 169,
+      "age_days": 170,
       "video_id": "m0nMtE2p2gU",
       "video_title": "IC Plain : หมวดที่ 1_บทที่ 1 และ บทที่ 2 - อ.ดวงดี",
       "channel_name": "AIMC Knowledge",
